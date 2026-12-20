@@ -1,0 +1,53 @@
+combat:
+  # Maximum reach distance in blocks for the Punch combat action
+  punch-reach: 4.0
+  # Radius in blocks around either the attacker or target to pull nearby players and dummies into combat
+  join-radius: 5.0
+  # Radius in blocks around every active participant of an existing combat zone where no new combat can be started
+  zone-exclusion-radius: 32.0
+  # Distance in blocks at which two active combat zones merge after an action is committed within reach of another zone
+  zone-merge-radius: 16.0
+  # Radius in blocks from an active combat zone within which /emote prompts a non-combatant player to join combat
+  emote-join-radius: 8.0
+  # Soft per-turn movement limit in blocks along X/Y/Z from turn-start position (±8 cube; set to 0 to disable)
+  turn-movement-limit: 8
+  # Turn time limit in seconds (default 300 = 5 minutes; set to 0 to disable)
+  turn-time-limit-seconds: 300
+
+resource-pack:
+  # Enable the self-hosted HTTP resource pack server and automatic delivery to players
+  enabled: true
+
+  # Interface to bind the embedded HTTP server to (0.0.0.0 listens on all interfaces)
+  bind-host: "0.0.0.0"
+
+  # Public hostname or IP that player clients will connect to
+  public-host: "127.0.0.1"
+
+  # Port for the embedded creative-server HTTP server
+  port: 7270
+
+  # Optional full base URL override (for example behind a reverse proxy: https://pack.example.com)
+  # When empty, http://<public-host>:<port> is used
+  public-url: ""
+
+  # Only serve requests carrying vanilla Minecraft client headers
+  valid-minecraft-clients-only: false
+
+  # Require players to accept the resource pack
+  required: true
+
+  # Replace any previously applied server resource packs when sending this pack
+  replace: true
+
+  # MiniMessage prompt shown to players on the resource pack screen
+  prompt: "<gold>Combat</gold> <gray>requires the server resource pack for custom models and assets.</gray>"
+
+  # Pack description written to pack.mcmeta (MiniMessage supported)
+  description: "<gold>Combat Server Resource Pack</gold>"
+
+  # Automatically merge BetterModel's generated resource pack into our custom pack
+  merge-bettermodel: true
+
+  # Write a copy of the built ZIP to plugins/Combat/resource-pack.zip for inspection
+  write-debug-zip: false
