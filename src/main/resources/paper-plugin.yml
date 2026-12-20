@@ -1,0 +1,27 @@
+name: Combat
+version: '${version}'
+main: com.example.combat.CombatPlugin
+loader: com.example.combat.CombatPluginLoader
+description: Combat PaperMC plugin
+api-version: '26.3'
+
+dependencies:
+  server:
+    BetterModel:
+      load: BEFORE
+      required: true
+      join-classpath: true
+
+permissions:
+  combat.pack.reload:
+    description: Allows reloading and inspecting the Combat server resource pack
+    default: op
+  combat.admin:
+    description: Allows administrative combat commands
+    default: op
+  combat.dummy:
+    description: Allows creating, removing, and controlling combat dummy NPCs
+    default: op
+  combat.conditions:
+    description: Allows adding and removing temporary combat conditions
+    default: op
