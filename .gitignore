@@ -7,7 +7,8 @@ logs/
 repos/
 jars/
 decompiled/
-.agents/
+.agents/*
+!.agents/skills/
 
 .idea/
 *.iml
