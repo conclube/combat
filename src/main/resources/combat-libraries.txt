@@ -1,0 +1,3 @@
+team.unnamed:creative-api:${creativeVersion}
+team.unnamed:creative-serializer-minecraft:${creativeVersion}
+team.unnamed:creative-server:${creativeVersion}
